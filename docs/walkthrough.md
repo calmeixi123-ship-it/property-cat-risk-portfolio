@@ -194,6 +194,19 @@ Main driver: resolving unknown construction (+$4.5M). Removing duplicates: −$1
 | Pricing | 88 Habitational policies have modeled AAL above premium | 88 of 594 Habitational policies, against 39 of 538 Main Street. Modeled AAL is 51.3% of Habitational premium (Query 13) | Refer these policies to underwriting before renewal: review rate, deductible and limit |
 | Fort Myers landfall | about $783M of TIV within 40 km | 0–40 km: 152 locations, 92 policies, $783M. 40–80 km: $135M. 80–120 km: $31M. This is exposed value, not estimated loss (Query 14) | Give the claims team the affected policy list, starting with the 0–40 km ring |
 
+### 1. Which program is more expensive? (Simpson's paradox)
+
+The measure is loss cost: AAL per $1,000 of TIV (Query 11).
+
+| Program | High-hazard tier | Low-hazard tier | Overall | Share of TIV in high tier |
+|---|---:|---:|---:|---:|
+| Habitational (apartments) | **4.03** | **0.62** | 1.10 | 13.8% |
+| Main Street Commercial (shops, offices, restaurants) | 2.53 | 0.44 | **2.26** | 86.9% |
+
+Habitational is more expensive within each tier but cheaper overall, because most of its value sits in low-hazard zones. A portfolio average measures where a program writes as much as how risky its buildings are.
+
+### 2. Where does the risk accumulate?
+
 **Zone accumulation, top 8**
 
 | zone_code | tiv_busd | tiv_share_pct | aal_share_pct |
@@ -207,7 +220,28 @@ Main driver: resolving unknown construction (+$4.5M). Removing duplicates: −$1
 | SC-CH | 1.46 | 5.9 | 5.8 |
 | TX-CC | 1.02 | 4.1 | 5.3 |
 
-**Why:** Habitational has only about 14% of its value in high-hazard zones, against 87% for Main Street (Simpson's paradox).
+CA-SIERRA holds 4.1% of TIV but produces 11.8% of AAL ($5.23M). Allocating each policy's premium to zones by TIV (a calculation outside the 14 queries), it collects 7.5% of premium ($7.97M), so modeled catastrophe loss takes about 66% of premium there against 42% for the whole portfolio. This shows high expected loss per dollar insured. It does not measure how much a single event could take from the zone.
+
+### 3. Which policies are under-priced?
+
+| Program | Policies | Modeled AAL above premium | Catastrophe loss ratio (AAL ÷ premium) |
+|---|---:|---:|---:|
+| Habitational | 594 | **88** | 51.3% |
+| Main Street Commercial | 538 | 39 | 40.8% |
+
+For the policies counted here, premium does not cover even the average annual catastrophe loss, before any other losses or expenses (Query 13). This applies to those policies, not to the whole program.
+
+### 4. A hurricane is coming: what is exposed?
+
+Hypothetical center at Fort Myers, Florida (Query 14).
+
+| Distance from center | Locations | Policies | TIV |
+|---|---:|---:|---:|
+| 0–40 km | 152 | 92 | $783M |
+| 40–80 km | 25 | 21 | $135M |
+| 80–120 km | 7 | 7 | $31M |
+
+TIV is the insured value in range, not an estimate of loss. The next step would be to export the affected policy list for the claims team; this query only summarizes by distance.
 
 **Impact:** compare programs within a hazard tier, refer under-priced renewals, and cap new business in the hot zone.
 
