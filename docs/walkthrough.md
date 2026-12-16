@@ -187,12 +187,12 @@ Main driver: resolving unknown construction (+$4.5M). Removing duplicates: −$1
 
 **Result:**
 
-| Question | Finding |
-|---|---|
-| Habitational vs Main Street | Habitational costs more in both hazard tiers, but half as much overall |
-| Accumulation | one Sierra zone has 4% of TIV and 12% of AAL |
-| Pricing | 88 Habitational policies have modeled AAL above premium |
-| Fort Myers landfall | about $783M of TIV within 40 km |
+| Question | Finding | Evidence (data) | Recommendation |
+|---|---|---|---|
+| Habitational vs Main Street | Habitational costs more in both hazard tiers, but half as much overall | AAL per $1,000 TIV, Habitational vs Main Street: high tier 4.03 vs 2.53, low tier 0.62 vs 0.44, overall 1.10 vs 2.26. Share of TIV in high tier: 13.8% vs 86.9% (Query 11) | Compare and price programs within the same hazard tier, not on the portfolio average |
+| Accumulation | one Sierra zone has 4% of TIV and 12% of AAL | CA-SIERRA: $1.02B TIV, 4.1% of TIV, 11.8% of AAL (Query 12) | Cap new business in the zone or require a higher rate there |
+| Pricing | 88 Habitational policies have modeled AAL above premium | 88 of 594 Habitational policies, against 39 of 538 Main Street. Modeled AAL is 51.3% of Habitational premium (Query 13) | Refer these policies to underwriting before renewal: review rate, deductible and limit |
+| Fort Myers landfall | about $783M of TIV within 40 km | 0–40 km: 152 locations, 92 policies, $783M. 40–80 km: $135M. 80–120 km: $31M. This is exposed value, not estimated loss (Query 14) | Give the claims team the affected policy list, starting with the 0–40 km ring |
 
 **Zone accumulation, top 8**
 
