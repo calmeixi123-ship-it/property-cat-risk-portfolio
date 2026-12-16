@@ -9,7 +9,10 @@ A portfolio review for a fictional San Diego MGA: exposure data quality, AAL and
 - Earthquake is 12% of AAL but 68% of the 1-in-250 tail.
 - Habitational has a higher loss cost than Main Street Commercial in both hazard tiers, yet about half its overall loss cost (Simpson's paradox).
 
-![Occurrence EP curve](docs/images/ep_curve.png)
+## Dashboard
+A static capture of `outputs/dashboard.html`.
+
+![CAT portfolio dashboard](docs/images/dashboard.png)
 
 ## Model
 Hazard → Exposure → Vulnerability → Financial → AAL / EP curves → Reinsurance. Formulas and assumptions are in the [walkthrough](docs/walkthrough.md).
