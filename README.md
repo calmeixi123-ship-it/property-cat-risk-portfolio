@@ -17,18 +17,23 @@ Hazard → Exposure → Vulnerability → Financial → AAL / EP curves → Rein
 ## Repository
 | Path | Contents |
 |---|---|
-| `src/generate_data.py` | Seeded generator: exposure, event set, loss model, SQLite |
+| `data/` | Exposure inputs: accounts, policies, locations, inspections, lookup tables |
+| `model_data/` | Model assumptions (zones, vulnerability, replacement cost) and the generated event set |
+| `model/` | Loss model code and table definitions |
+| `scripts/` | Generate data and run the model, export query results, build the dashboard |
 | `sql/queries.sql` | 14 analysis queries |
-| `src/build_dashboard.py` | Builds `docs/dashboard.html` from those queries |
-| `docs/` | Walkthrough, data model, dashboard, charts |
+| `outputs/` | Model result tables, query results, dashboard |
+| `docs/` | Walkthrough, data model, charts |
 | `powerbi/` | Data extract and build notes for Power BI |
+| `config.json` | Seed, reference date, portfolio size, simulation years (the SQL hard-codes the reference date) |
 
 ## Run
 Python 3.10 or later.
 
 ```bash
 pip install -r requirements.txt
-python src/generate_data.py
-python src/build_dashboard.py
+python scripts/generate_data.py
+python scripts/export_results.py
+python scripts/build_dashboard.py
 ```
-The database and TSV files are written to `output/`.
+This rewrites `data/`, `outputs/` and the event set; the SQLite database is written to `build/`.

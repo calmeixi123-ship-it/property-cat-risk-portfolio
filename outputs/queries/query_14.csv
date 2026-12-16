@@ -1,0 +1,4 @@
+ring,locations,policies,tiv_musd
+A 0-40 km,152,92,782.5
+B 40-80 km,25,21,135.0
+C 80-120 km,7,7,31.3

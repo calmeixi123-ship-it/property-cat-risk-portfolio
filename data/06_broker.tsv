@@ -1,0 +1,11 @@
+id	broker_name	feed_type
+1	Ashcroft Wholesale	API
+2	Bluewater Risk Partners	ACORD_XML
+3	Cedar Point Brokerage	PORTAL
+4	Delmar Insurance Services	ACORD_XML
+5	Eastgate E&S	API
+6	Foxhollow Associates	PORTAL
+7	Granite Bay Brokers	BORDEREAUX_XLSX
+8	Highline Wholesale	BORDEREAUX_XLSX
+9	Ironwood Specialty	PORTAL
+10	Juniper Risk	API

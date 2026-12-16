@@ -57,7 +57,7 @@ gross     = min( max(ground-up − deductible% × TIV, 0), limit% × TIV )
 
 ## Step 1. Build the data
 
-**Method:** `src/generate_data.py (seed 42) → 16 TSV files → SQLite`. The flow is account → policy → location → model loss → reinsurance.
+**Method:** `scripts/generate_data.py (seed 42) → 16 TSV files (data/, model_data/, outputs/tables/) → SQLite`. The flow is account → policy → location → model loss → reinsurance.
 
 **Result:** 1,500 policies, 5,267 location records, 760 stochastic events, 10,000 simulated years. Planted problems: unknown construction, under-reported values, duplicate records.
 
@@ -217,7 +217,7 @@ Main driver: resolving unknown construction (+$4.5M). Removing duplicates: −$1
 
 **Result:** the rebuilt TSV files are identical, the foreign-key and integrity checks pass, and the dashboard renders.
 
-The dashboard itself is [dashboard.html](dashboard.html) (download and open in a browser); its charts and tables appear in Steps 3 to 7 above.
+The dashboard itself is [dashboard.html](../outputs/dashboard.html) (download and open in a browser); its charts and tables appear in Steps 3 to 7 above.
 
 **Why:** a number you cannot reproduce cannot be defended.
 

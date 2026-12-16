@@ -1,0 +1,11 @@
+broker_name,feed_type,records,unknown_construction_pct,missing_year_pct,zip_geocode_pct,duplicate_pct,late_pct,building_usd_per_sqft
+Granite Bay Brokers,BORDEREAUX_XLSX,518,48.8,21.8,11.2,11.2,6.9,158.0
+Highline Wholesale,BORDEREAUX_XLSX,346,47.4,23.1,11.6,9.5,6.6,158.0
+Cedar Point Brokerage,PORTAL,636,14.8,10.1,10.7,3.1,4.4,231.0
+Foxhollow Associates,PORTAL,623,12.2,7.7,10.9,5.0,5.1,234.0
+Ironwood Specialty,PORTAL,394,11.2,9.6,12.9,4.1,7.1,232.0
+Bluewater Risk Partners,ACORD_XML,691,10.3,7.5,8.8,3.5,6.4,233.0
+Eastgate E&S,API,513,8.0,5.3,8.4,1.0,4.3,234.0
+Delmar Insurance Services,ACORD_XML,499,7.8,7.0,11.8,2.4,6.6,235.0
+Ashcroft Wholesale,API,807,6.7,6.8,11.0,1.1,4.0,231.0
+Juniper Risk,API,352,6.5,5.4,8.0,1.4,3.4,235.0

@@ -8,7 +8,7 @@ import sqlite3
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DB = ROOT / "output" / "insurance_property_cat_risk_medium.sqlite"
+DB = ROOT / "build" / "insurance_property_cat_risk_medium.sqlite"
 SQL = ROOT / "sql" / "queries.sql"
 
 
@@ -85,8 +85,8 @@ th:first-child,td:first-child{{text-align:left}}
 <p>In-force 12/01/2026. Synthetic data with a simplified teaching model; not Moody's RMS output.</p>
 {sections}
 </body></html>"""
-    (ROOT / "docs" / "dashboard.html").write_text(page)
-    print("wrote docs/dashboard.html")
+    (ROOT / "outputs" / "dashboard.html").write_text(page)
+    print("wrote outputs/dashboard.html")
 
 
 if __name__ == "__main__":

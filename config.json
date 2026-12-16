@@ -1,0 +1,7 @@
+{
+  "random_seed": 42,
+  "reference_date": "2026-12-01",
+  "n_accounts": 1500,
+  "n_sim_years": 10000,
+  "secondary_sigma": 0.3
+}

@@ -1,0 +1,5 @@
+exposure_version,layer_name,attach_musd,exhaust_musd,attach_events_per_100yr,exhaust_events_per_100yr,loss_on_line,rate_on_line
+AS_RECEIVED,Layer 1,50.0,190.0,26.25,3.03,0.1058,0.18
+CLEANSED,Layer 1,50.0,190.0,28.64,3.91,0.1214,0.18
+AS_RECEIVED,Layer 2,190.0,400.0,3.03,0.38,0.0116,0.08
+CLEANSED,Layer 2,190.0,400.0,3.91,0.47,0.0141,0.08

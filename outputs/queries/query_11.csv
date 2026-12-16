@@ -1,0 +1,5 @@
+program_code,high_tier_loss_cost,low_tier_loss_cost,overall_loss_cost,high_tier_tiv_pct
+HAB,4.03,0.624,1.095,13.8
+MSC,2.532,0.441,2.258,86.9
+IND,1.855,0.246,1.152,56.3
+HOS,2.783,0.382,1.921,64.1

@@ -1,0 +1,3 @@
+id	analysis_name	exposure_version	model_version	run_date
+1	In-force 12/01 as received	AS_RECEIVED	SIM-CAT 1.0 (RMS-style)	2026-12-01
+2	In-force 12/01 cleansed	CLEANSED	SIM-CAT 1.0 (RMS-style)	2026-12-01
